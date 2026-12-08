@@ -12,6 +12,7 @@ Final-year Nuclear Power Plants student at Tashkent State Technical University (
 
 ### 🛠 Stack
 Python · Pandas · NumPy · scikit-learn · XGBoost · PyTorch · Streamlit
+
 Learning now: SQL · FastAPI · Docker
 
 ### 📫 Contact
